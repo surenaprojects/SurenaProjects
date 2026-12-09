@@ -122,11 +122,23 @@
 
 ## 🏆 &nbsp; GitHub Achievements
 
-<div align="center">
 
-[![GitHub Contribution Grid](https://ghchart.rshah.org/409ba5/surenaprojects)](https://github.com/surenaprojects)
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/surenaprojects/surenaprojects/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/surenaprojects/surenaprojects/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/surenaprojects/surenaprojects/output/github-contribution-grid-snake.svg"
+    width="100%"
+  />
+</picture>
 
-</div>
 
 ---
 
