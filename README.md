@@ -124,7 +124,7 @@
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=surenaprojects&bg_color=0D1117&color=00D4FF&line=00FF88&point=ffffff&area=true&area_color=00D4FF&hide_border=true&radius=8)](https://github.com/surenaprojects)
+[![GitHub Contribution Grid](https://ghchart.rshah.org/409ba5/surenaprojects)](https://github.com/surenaprojects)
 
 </div>
 
