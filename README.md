@@ -122,7 +122,6 @@
 
 ## 🏆 &nbsp; GitHub Achievements
 
-
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
@@ -138,7 +137,6 @@
     width="100%"
   />
 </picture>
-
 
 ---
 
